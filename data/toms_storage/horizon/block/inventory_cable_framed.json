@@ -1,0 +1,5 @@
+{
+  "template": "minecraft:chorus_plant",
+  "connects_to": "#toms_storage:cable_connectable",
+  "thickness": 6
+}
