@@ -1,7 +1,11 @@
 MIT License
 
-Copyright (c) 2026 Horizon Veinminer contributors
+Copyright (c) Tom5454 and contributors of Tom's Simple Storage
+  (https://github.com/tom5454/Toms-Storage)
 Copyright (c) 2026 Horizon native mod contributors
+
+Ported to Horizon by the maintainers of this repository. The port keeps the original
+license; the upstream copyright above covers the ported code, assets and data.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
