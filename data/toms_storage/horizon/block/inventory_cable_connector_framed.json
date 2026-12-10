@@ -1,0 +1,9 @@
+{
+  "template": "minecraft:chorus_plant",
+  "state_properties": {
+    "facing": { "type": "enum", "values": ["down", "up", "north", "south", "west", "east"] }
+  },
+  "default_state": { "facing": "down" },
+  "connects_to": "#toms_storage:cable_connectable",
+  "thickness": 6
+}
